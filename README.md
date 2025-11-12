@@ -1,0 +1,3 @@
+# Endpoint Security Monitoring System using EDR Concepts
+
+This project simulates an Endpoint Detection and Response system...
